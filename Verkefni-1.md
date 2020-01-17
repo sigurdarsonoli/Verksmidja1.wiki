@@ -8,7 +8,7 @@ Að verja viðkvæmu tölvuna frá umhverfinu.
 * Að mæla settið svo það passaði í
 * Passa að gefa nóg svigrúm fyrir innstungur og snúrur
 
-**Verferlið:**
+**Verkferlið:**
 Notast var við Tinkercad.com til að hanna og skapa kassann.
 
 [Linkur að Hönnunarteikningu](https://www.tinkercad.com/things/1tyoQIK9Gkc)
