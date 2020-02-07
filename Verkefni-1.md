@@ -25,7 +25,7 @@ Notast var við Tinkercad.com til að hanna og skapa kassann.
 
 ![Lokaprentun](https://github.com/sigurdarsonoli/Verksmidja1/blob/master/image2.jpeg)
 ![Arduino passar í](https://github.com/sigurdarsonoli/Verksmidja1/blob/master/image1.jpeg)
-!(https://github.com/sigurdarsonoli/Verksmidja1/blob/master/image0.jpeg)
+![](https://github.com/sigurdarsonoli/Verksmidja1/blob/master/image0.jpeg)
 
 
  
