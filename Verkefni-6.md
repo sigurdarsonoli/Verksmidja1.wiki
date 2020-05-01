@@ -17,10 +17,6 @@ hversu hratt hann snýr. Þeir geta ekki sagt um endastöðu mótorsins eins og 
 
 1. NPN transistorar hafa 2 stór N svæði og eitt lítið P svæði. Þeir magna spennuna sem þeir taka frá 'base' með því að 
 leiða spennu frá 'collector' í gegnum P svæðið að 'emitternum' í réttum hlutföllum við spennuna frá 'base'. 
-Ef 'base' tekur við engri spennu kemst engin spenna frá 'collector' í gegn.
-
-PNP transistorar haga sér öfugt. Þeir hafa 2 stór P svæði og eitt lítið N svæði. Þeir koma í veg fyrir leiðslu milli 
-'collector' og 'emitter' þegar spenna er leidd að 'base'. Þegar 'base' vantar spennu leiðist spennan í öfuga átt við 
-NPN transistora, hún leiðist frá 'emitter' frá 'collector'.
+Ef 'base' tekur við engri spennu kemst engin spenna frá 'collector' í gegn. PNP transistorar haga sér öfugt. Þeir hafa 2 stór P svæði og eitt lítið N svæði. Þeir koma í veg fyrir leiðslu milli 'collector' og 'emitter' þegar spenna er leidd að 'base'. Þegar 'base' vantar spennu leiðist spennan í öfuga átt við NPN transistora, hún leiðist frá 'emitter' frá 'collector'.
 
 
