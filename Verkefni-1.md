@@ -14,7 +14,7 @@ Notast var við Tinkercad.com til að hanna og skapa kassann.
 [Linkur að Hönnunarteikningu](https://www.tinkercad.com/things/1tyoQIK9Gkc)
 
 ![Mælingarteikning Kassans](https://github.com/sigurdarsonoli/Verksmidja1/blob/master/Arduio.kassam%C3%A6ling.PNG)
-![Mælingarteikning Loks](https://github.com/sigurdarsonoli/Verksmidja1/blob/master/Arduino.lokm%C3%A6ling.PNG)
+![Mælingarteikning Loks](https://github.com/sigurdarsonoli/Verksmidja1/blob/master/Verkefni-1/Arduino.lokm%C3%A6ling.PNG)
 ![Mælingarteikning Pinna](https://github.com/sigurdarsonoli/Verksmidja1/blob/master/Arduino.pinnam%C3%A6ling.PNG)
 
 **Niðurstaða**
