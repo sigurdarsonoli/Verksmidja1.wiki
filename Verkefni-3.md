@@ -11,7 +11,7 @@ Hönnun á SVG Logo.
 **Verkferlið:**
 Notast var við Incscape til að hanna logo.
 
-[Hlekkur að Logoi](https://www.tinkercad.com/things/1tyoQIK9Gkc)
+[Hlekkur að Logoi](https://github.com/sigurdarsonoli/Verksmidja1/tree/master/Verkfni-3)
 
 **Niðurstaða**
 
