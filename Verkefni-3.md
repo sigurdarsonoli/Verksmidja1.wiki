@@ -11,7 +11,7 @@ Hönnun á SVG Logo.
 **Verkferlið:**
 Notast var við Incscape til að hanna logo.
 
-[Hlekkur að Logoi]https://github.com/sigurdarsonoli/Verksmidja1/blob/master/Verkfni-3/forge.svg)
+[Hlekkur að Logoi](https://github.com/sigurdarsonoli/Verksmidja1/blob/master/Verkfni-3/forge.svg)
 
 **Hönnunarferli**
 
@@ -20,7 +20,7 @@ Notast var við Incscape til að hanna logo.
 Dýrið mátti ekki vera of flókið svo að það sé auðþekkjanlegt þegar það er teiknað í einföldum dráttum svo ég valdi frosk.
 Hægt væri að segja að einfalda stílun froskins sé byggð á verunni "Snoo" sem er andlit vefsíðunnar "Reddit.com".
 
-![Hér er Snoo]()
+![Hér er Snoo](https://github.com/sigurdarsonoli/Verksmidja1/blob/master/Verkfni-3/snoo.png)
 
 
 ![Loka útgáfa](https://raw.githubusercontent.com/sigurdarsonoli/Verksmidja1/d35d59c08398be6d87e3f505c1230e297c2a0d06/Verkfni-3/forge.svg)
