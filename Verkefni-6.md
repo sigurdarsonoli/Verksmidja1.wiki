@@ -1,7 +1,6 @@
 **Verkefni 6**
 
-**6.1**
-**Spurningar:**
+**### 6.1: DC motor og Transistors**
 
 1. DC mótorar vinna stanslaust svo lengi sem þeir eru tengdir í rafmagn og er þess vegna ekki auðvelt að stjórna 
 snúningnum auðveldlega. Skrefmótorar vinna með opna rás og því vinna skref fyrir skref þegar tengdir við rafmagn.
@@ -19,4 +18,6 @@ hversu hratt hann snýr. Þeir geta ekki sagt um endastöðu mótorsins eins og 
 leiða spennu frá 'collector' í gegnum P svæðið að 'emitternum' í réttum hlutföllum við spennuna frá 'base'. 
 Ef 'base' tekur við engri spennu kemst engin spenna frá 'collector' í gegn. PNP transistorar haga sér öfugt. Þeir hafa 2 stór P svæði og eitt lítið N svæði. Þeir koma í veg fyrir leiðslu milli 'collector' og 'emitter' þegar spenna er leidd að 'base'. Þegar 'base' vantar spennu leiðist spennan í öfuga átt við NPN transistora, hún leiðist frá 'emitter' frá 'collector'.
 
+[Lesson 13. DC Motors](https://github.com/sigurdarsonoli/Verksmidja1/blob/master/Verkefni-6/Amazing%20Bombul-Gogo.png)
 
+1. 
